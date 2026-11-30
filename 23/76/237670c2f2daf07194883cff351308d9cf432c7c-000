@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muscle Car Claude 1</title>
+<!-- 20 November 2026, 11:09 Europe/Paris: synthesis of the Muscle Car Claude 1 project (ZenRay Meshes, global scene by stages). -->
+<style>
+@font-face{font-family:'Adobe Clean';src:url(fonts/AdobeClean-Regular.woff2) format('woff2');font-weight:100 450}
+@font-face{font-family:'Adobe Clean';src:url(fonts/AdobeClean-Medium.woff2) format('woff2');font-weight:451 900}
+:root{--bg:#f6f6f4;--ink:#1d1d1f;--muted:#5d5d62;--line:#c9c9cf;--accent:#c96a2a;--box:#ffffff;--font:'Adobe Clean','Hiragino Sans W4',sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#161618;--ink:#ececee;--muted:#a3a3a8;--line:#3c3c42;--box:#222226}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55}
+main{max-width:1000px;margin:0 auto;padding:48px 16px}
+h1{font-weight:500;font-size:40px;margin:0 0 20px}
+p{margin:0 0 14px;color:var(--ink)}
+figure{margin:28px 0}
+img,video,svg{width:100%;height:auto;display:block;border-radius:8px}
+svg text{font-family:var(--font);fill:var(--ink)}
+svg .b{fill:var(--box);stroke:var(--line);stroke-width:1.5}
+svg .a{stroke:var(--accent);stroke-width:2;fill:none}
+svg .m{fill:var(--muted)}
+</style></head><body><main>
+<h1>Muscle Car Claude 1</h1>
+<p>Ce projet sert à apprendre comment construire une voiture complexe pièce par pièce sans que les pièces se contredisent : on reprend le timelapse d'un auteur qui modélise une muscle car dans Blender, et l'on refait sa voiture dans le même ordre que lui, du châssis aux élargisseurs rivetés, en gardant chaque étape visible.</p>
+<p>Tout se construit dans une seule scène, de l'intérieur vers l'extérieur : chaque pièce se pose autour de celles qui existent déjà, la peau est une grille unique découpée en panneaux qui s'emboîtent, et à chaque passage trois contrôles tranchent : la silhouette contre la photo de profil, l'ajustement des pièces entre elles (rien ne traverse, rien ne flotte, les roues braquent sans toucher) et la topologie en quadrilatères. Le dernier passage atteint 0,951 de recouvrement de profil avec un ajustement sans défaut.</p>
+<figure><svg viewBox="0 0 1920 1080" role="img" aria-label="Chaîne de construction de la Muscle Car">
+<text x="80" y="110" font-size="44" font-weight="500">De la vidéo à la voiture vérifiée</text>
+<g font-size="26">
+<rect class="b" x="80" y="200" width="300" height="190" rx="14"/><text x="105" y="250" font-weight="500">Vidéo de l'auteur</text><text x="105" y="295">199 images lues</text><text x="105" y="335" class="m">une par seconde</text>
+<rect class="b" x="440" y="200" width="300" height="190" rx="14"/><text x="465" y="250" font-weight="500">Références</text><text x="465" y="295">profil à 290 px/m</text><text x="465" y="335" class="m">ordre en 25 étapes</text>
+<rect class="b" x="800" y="200" width="300" height="190" rx="14"/><text x="825" y="250" font-weight="500">Scène globale</text><text x="825" y="295">134 composants</text><text x="825" y="335" class="m">une collection par étape</text>
+<rect class="b" x="1160" y="200" width="300" height="190" rx="14"/><text x="1185" y="250" font-weight="500">Contrôles</text><text x="1185" y="295">profil, FitCheck, quads</text><text x="1185" y="335" class="m">à chaque passage</text>
+<rect class="b" x="1520" y="200" width="320" height="190" rx="14"/><text x="1545" y="250" font-weight="500">V_016</text><text x="1545" y="295">profil 0,951</text><text x="1545" y="335">FitCheck sans défaut</text>
+<path class="a" d="M380 295H440M740 295H800M1100 295H1160M1460 295H1520"/>
+<text x="80" y="520" font-size="30" font-weight="500">Ajustement, passage par passage</text>
+<text x="80" y="580">V_005 : 68 pièces qui se traversent, 2 flottantes, 7 surfaces superposées, 78 positions de roue qui touchent</text>
+<text x="80" y="630">V_006 : plancher étroit aux roues, longerons sous le plancher : 26, 2, 1, 0</text>
+<text x="80" y="680">V_008 : les faces avant et arrière comptent leur épaisseur : 3, 0, 1, 0</text>
+<text x="80" y="730">V_011 à V_016 : contre-porte, poche de calandre, splitter mesuré : 0, 0, 0, 0</text>
+<text x="80" y="830" font-size="30" font-weight="500">Silhouette de profil (recouvrement)</text>
+<text x="80" y="890">V_001 0,826   ·   V_004 0,940   ·   V_013 0,942   ·   V_015 0,951   ·   V_016 0,951</text>
+<text x="80" y="990" class="m" font-size="22">Ordre logique de la méthode ; chiffres lus dans build/V_NNN/sil.json et fit.json du projet, le 20 November 2026.</text>
+</g></svg></figure>
+<figure><img src="board.jpg" alt="Planche V_016 : vues trois quarts, dessus, profil comparé, face et arrière"></figure>
+<figure><img src="timelapse.jpg" alt="Six étapes : l'auteur à gauche, notre scène à droite"></figure>
+<figure><video src="Timelapse.mp4" controls muted playsinline></video></figure>
+</main></body></html>
