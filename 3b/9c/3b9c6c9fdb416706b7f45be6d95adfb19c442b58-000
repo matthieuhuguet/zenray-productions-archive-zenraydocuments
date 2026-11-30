@@ -1,0 +1,59 @@
+{
+  "schema": "zenray-documents/document@1",
+  "id": "zenray-meshes-three-cars-19-november-2026",
+  "title": "ZenRay Meshes, trois voitures",
+  "kind": "synthesis",
+  "language": "fr",
+  "tags": [
+    "zenray-meshes",
+    "evolution"
+  ],
+  "projects": [
+    "zenray-meshes"
+  ],
+  "related": [],
+  "createdAt": "2026-11-19T23:36:10+01:00",
+  "updatedAt": "2026-11-19T23:36:10+01:00",
+  "latest": 1,
+  "status": "sealed",
+  "versions": [
+    {
+      "n": 1,
+      "dir": "zenray-meshes-three-cars-19-november-2026/V_001-19-November-2026-2336",
+      "main": "index.html",
+      "status": "sealed",
+      "storage": "local",
+      "createdAt": "2026-11-19T23:36:10+01:00",
+      "note": "Car1 v761, Apollo (Car2) et Bugatti Tourbillon Gemini 1 V_089 ; pile technique et intention, 25 October au 19 November 2026",
+      "origin": null,
+      "files": [
+        {
+          "path": "AdobeClean-Regular.woff2",
+          "bytes": 129008,
+          "sha256": "b71243b14a6b3c16abeb93215eda025e801de089950a357b0ffdf0e77325eef8"
+        },
+        {
+          "path": "_thumb.webp",
+          "bytes": 55898,
+          "sha256": "c907bbd637ec73effc591d56c4e0f043d9b7bb0a198ac7715c81d9d9efb1f82f"
+        },
+        {
+          "path": "board.png",
+          "bytes": 1395951,
+          "sha256": "44313a736cbf84ec58125d12c758fd5c08c4e54ed16cea8725b66953039cc0e5"
+        },
+        {
+          "path": "index.html",
+          "bytes": 2650,
+          "sha256": "ebad7cddaaada80c46791cc1adf0603ffc8881fb5deb6b053054ffcd55ebf2cd"
+        },
+        {
+          "path": "timeline.png",
+          "bytes": 455052,
+          "sha256": "737d4e4d458feaddd4f27405d0ced7ced971ec480269087805d5a0f7b0c866c5"
+        }
+      ],
+      "thumb": "_thumb.webp"
+    }
+  ]
+}

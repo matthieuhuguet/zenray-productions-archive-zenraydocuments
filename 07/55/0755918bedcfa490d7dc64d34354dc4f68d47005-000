@@ -1,0 +1,44 @@
+{
+  "schema": "zenray-documents/document@1",
+  "id": "zenray-meshes-v6-synthesis",
+  "title": "ZenRay Meshes V6",
+  "kind": "synthesis",
+  "language": "fr",
+  "tags": [
+    "knight-elbow",
+    "v6"
+  ],
+  "projects": [
+    "zenray-meshes"
+  ],
+  "related": [],
+  "createdAt": "2026-11-14T22:17:20+01:00",
+  "updatedAt": "2026-11-14T22:17:20+01:00",
+  "latest": 1,
+  "status": "sealed",
+  "versions": [
+    {
+      "n": 1,
+      "dir": "zenray-meshes-v6-synthesis/V_001-14-November-2026-2217",
+      "main": "index.html",
+      "status": "sealed",
+      "storage": "local",
+      "createdAt": "2026-11-14T22:17:20+01:00",
+      "note": "Synthèse de la V6, Knight Elbow fini et validé le 14 November 2026 ; générée par Articles/build/BuildSynthesisV6.py",
+      "origin": null,
+      "files": [
+        {
+          "path": "_thumb.webp",
+          "bytes": 48642,
+          "sha256": "88b7bbafd6b0a6f26bf1a7405a7573b641331f959e1bb21071bca8bf58ce0ca8"
+        },
+        {
+          "path": "index.html",
+          "bytes": 981601,
+          "sha256": "72005fff97015862eb8c5cb15cde5bbc37a58b4c55878842944b7c6033afc0c4"
+        }
+      ],
+      "thumb": "_thumb.webp"
+    }
+  ]
+}
