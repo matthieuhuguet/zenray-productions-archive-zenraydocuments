@@ -1,8 +1,8 @@
 {
   "schema": "zenray-documents/index@1",
   "cloud": "pages/ZenRayDocuments",
-  "updatedAt": "2026-11-14T12:04:23+01:00",
-  "count": 85,
+  "updatedAt": "2026-11-30T23:32:26+01:00",
+  "count": 89,
   "documents": [
     {
       "id": "abonnement-max",
@@ -1002,6 +1002,169 @@
             "atelier": "/Users/zenray/.claude/tmp/tmp-zenray-motion-design/ui-mockups-21-October-2026"
           },
           "files": [],
+          "thumb": "_thumb.webp"
+        }
+      ]
+    },
+    {
+      "id": "muscle-car-claude1-20-november-2026",
+      "title": "Muscle Car Claude 1",
+      "kind": "synthesis",
+      "language": "fr",
+      "tags": [
+        "3d"
+      ],
+      "projects": [
+        "zenray-meshes"
+      ],
+      "related": [],
+      "createdAt": "2026-11-20T11:11:55+01:00",
+      "updatedAt": "2026-11-20T12:31:53+01:00",
+      "latest": 3,
+      "status": "sealed",
+      "versions": [
+        {
+          "n": 1,
+          "dir": "muscle-car-claude1-20-november-2026/V_001-20-November-2026-1111",
+          "main": "index.html",
+          "status": "sealed",
+          "storage": "local",
+          "createdAt": "2026-11-20T11:11:55+01:00",
+          "note": "Scène globale par étapes, V_016 (20 November 2026)",
+          "origin": null,
+          "files": [
+            {
+              "path": "Timelapse.mp4",
+              "bytes": 21949795,
+              "sha256": "8773071cb4b8888247e851314853be45c0a1927770bbb18d2cd640490033ebdc"
+            },
+            {
+              "path": "_thumb.webp",
+              "bytes": 33328,
+              "sha256": "bbedb77c8a80f64d8bc09c1477cb9d82608c04fdd098bafdf8d7487086c89fae"
+            },
+            {
+              "path": "board.jpg",
+              "bytes": 305186,
+              "sha256": "a5adbbc5b9a75488df06421287877fc7e6148c65e90dbca9fd20779fe08b5719"
+            },
+            {
+              "path": "fonts/AdobeClean-Medium.woff2",
+              "bytes": 130592,
+              "sha256": "b5b48caf058dd042f30b1e3e60c70d73cee52e21bde14e2efb4cde22dbee166f"
+            },
+            {
+              "path": "fonts/AdobeClean-Regular.woff2",
+              "bytes": 129008,
+              "sha256": "b71243b14a6b3c16abeb93215eda025e801de089950a357b0ffdf0e77325eef8"
+            },
+            {
+              "path": "index.html",
+              "bytes": 4979,
+              "sha256": "6615f8ee5e98cd827e77b4fe0d2836efe8fbaee447fcab2893bb097ee89f694e"
+            },
+            {
+              "path": "timelapse.jpg",
+              "bytes": 195933,
+              "sha256": "befee7ab25b73a3f079687c0660e1e9b665bcfb5bdfa07d8f7afecce194080bd"
+            }
+          ],
+          "thumb": "_thumb.webp"
+        },
+        {
+          "n": 2,
+          "dir": "muscle-car-claude1-20-november-2026/V_002-20-November-2026-1205",
+          "main": "index.html",
+          "status": "sealed",
+          "storage": "local",
+          "createdAt": "2026-11-20T12:05:17+01:00",
+          "note": "V_041, seconde passe de détails (20 November 2026)",
+          "origin": null,
+          "files": [
+            {
+              "path": "Timelapse.mp4",
+              "bytes": 24252455,
+              "sha256": "5f0b33307574356066dc04c5594ca26cdaaeb3a01a61f07172493d647952f6ad"
+            },
+            {
+              "path": "_thumb.webp",
+              "bytes": 33328,
+              "sha256": "bbedb77c8a80f64d8bc09c1477cb9d82608c04fdd098bafdf8d7487086c89fae"
+            },
+            {
+              "path": "board.jpg",
+              "bytes": 331046,
+              "sha256": "99869560c6947f409ab98859aad932d889f38f125d6ec7d752301278452166ba"
+            },
+            {
+              "path": "fonts/AdobeClean-Medium.woff2",
+              "bytes": 130592,
+              "sha256": "b5b48caf058dd042f30b1e3e60c70d73cee52e21bde14e2efb4cde22dbee166f"
+            },
+            {
+              "path": "fonts/AdobeClean-Regular.woff2",
+              "bytes": 129008,
+              "sha256": "b71243b14a6b3c16abeb93215eda025e801de089950a357b0ffdf0e77325eef8"
+            },
+            {
+              "path": "index.html",
+              "bytes": 5373,
+              "sha256": "cd568d9f3ef7b1de3e77195bd9cd77a9fe60cd6d1684a35417969d3e19db892d"
+            },
+            {
+              "path": "timelapse.jpg",
+              "bytes": 281587,
+              "sha256": "ab7edb81bee37e447adf9a2ae51e5a67439f5b88e79fcffb25c5b4d1bd71b539"
+            }
+          ],
+          "thumb": "_thumb.webp"
+        },
+        {
+          "n": 3,
+          "dir": "muscle-car-claude1-20-november-2026/V_003-20-November-2026-1231",
+          "main": "index.html",
+          "status": "sealed",
+          "storage": "local",
+          "createdAt": "2026-11-20T12:31:53+01:00",
+          "note": "V_055, troisième passe (20 November 2026)",
+          "origin": null,
+          "files": [
+            {
+              "path": "Timelapse.mp4",
+              "bytes": 24729681,
+              "sha256": "ca6c6db42cfa9c5d6df6850ca9f119edaf533d2329b759aed24307514b5a1968"
+            },
+            {
+              "path": "_thumb.webp",
+              "bytes": 33328,
+              "sha256": "bbedb77c8a80f64d8bc09c1477cb9d82608c04fdd098bafdf8d7487086c89fae"
+            },
+            {
+              "path": "board.jpg",
+              "bytes": 333608,
+              "sha256": "aa6b2cfb6c45ca1ae76b62822a1892c1a9fa64b57ccfc364b374803df682f4fc"
+            },
+            {
+              "path": "fonts/AdobeClean-Medium.woff2",
+              "bytes": 130592,
+              "sha256": "b5b48caf058dd042f30b1e3e60c70d73cee52e21bde14e2efb4cde22dbee166f"
+            },
+            {
+              "path": "fonts/AdobeClean-Regular.woff2",
+              "bytes": 129008,
+              "sha256": "b71243b14a6b3c16abeb93215eda025e801de089950a357b0ffdf0e77325eef8"
+            },
+            {
+              "path": "index.html",
+              "bytes": 5568,
+              "sha256": "b62372fa1265a0757f26eaa524a196239ffdd5f2ae3120bfb03880e008573272"
+            },
+            {
+              "path": "timelapse.jpg",
+              "bytes": 282325,
+              "sha256": "d18c59e74c38d5867cc68598b87a22ae6e1dae34f1b30fc70b11b765fa885076"
+            }
+          ],
           "thumb": "_thumb.webp"
         }
       ]
@@ -2258,6 +2421,42 @@
       ]
     },
     {
+      "id": "wheel-atoms-simple",
+      "title": "Roue Tourbillon, progression simple (3 maquettes)",
+      "kind": "design",
+      "language": "en",
+      "tags": [
+        "zenray-edit",
+        "zenray-blueprints-3d"
+      ],
+      "projects": [
+        "zenray-meshes"
+      ],
+      "related": [],
+      "createdAt": "2026-11-30T23:32:25+01:00",
+      "updatedAt": "2026-11-30T23:32:25+01:00",
+      "latest": 1,
+      "status": "sealed",
+      "versions": [
+        {
+          "n": 1,
+          "dir": "/Users/zenray/.claude/skills/zenray-edit/designs/2026-11-30-wheel-atoms-simple",
+          "main": "index.html",
+          "thumb": "_thumb.webp",
+          "status": "sealed",
+          "storage": "reference",
+          "createdAt": "2026-11-30T23:32:25+01:00",
+          "note": null,
+          "origin": {
+            "tool": "zenray-edit",
+            "legacy": true,
+            "atelier": "/Users/zenray/.claude/tmp/tmp-atoms-design-30-november-2026"
+          },
+          "files": []
+        }
+      ]
+    },
+    {
       "id": "wheel-fl-car2-zenray-meshes-karma",
       "title": "Roue avant Car2 : 5 rendus Karma CPU 2 048 px et post Houdini",
       "kind": "design",
@@ -3242,6 +3441,64 @@
       ]
     },
     {
+      "id": "zenray-meshes-three-cars-19-november-2026",
+      "title": "ZenRay Meshes, trois voitures",
+      "kind": "synthesis",
+      "language": "fr",
+      "tags": [
+        "zenray-meshes",
+        "evolution"
+      ],
+      "projects": [
+        "zenray-meshes"
+      ],
+      "related": [],
+      "createdAt": "2026-11-19T23:36:10+01:00",
+      "updatedAt": "2026-11-19T23:36:10+01:00",
+      "latest": 1,
+      "status": "sealed",
+      "versions": [
+        {
+          "n": 1,
+          "dir": "zenray-meshes-three-cars-19-november-2026/V_001-19-November-2026-2336",
+          "main": "index.html",
+          "status": "sealed",
+          "storage": "local",
+          "createdAt": "2026-11-19T23:36:10+01:00",
+          "note": "Car1 v761, Apollo (Car2) et Bugatti Tourbillon Gemini 1 V_089 ; pile technique et intention, 25 October au 19 November 2026",
+          "origin": null,
+          "files": [
+            {
+              "path": "AdobeClean-Regular.woff2",
+              "bytes": 129008,
+              "sha256": "b71243b14a6b3c16abeb93215eda025e801de089950a357b0ffdf0e77325eef8"
+            },
+            {
+              "path": "_thumb.webp",
+              "bytes": 55898,
+              "sha256": "c907bbd637ec73effc591d56c4e0f043d9b7bb0a198ac7715c81d9d9efb1f82f"
+            },
+            {
+              "path": "board.png",
+              "bytes": 1395951,
+              "sha256": "44313a736cbf84ec58125d12c758fd5c08c4e54ed16cea8725b66953039cc0e5"
+            },
+            {
+              "path": "index.html",
+              "bytes": 2650,
+              "sha256": "ebad7cddaaada80c46791cc1adf0603ffc8881fb5deb6b053054ffcd55ebf2cd"
+            },
+            {
+              "path": "timeline.png",
+              "bytes": 455052,
+              "sha256": "737d4e4d458feaddd4f27405d0ced7ced971ec480269087805d5a0f7b0c866c5"
+            }
+          ],
+          "thumb": "_thumb.webp"
+        }
+      ]
+    },
+    {
       "id": "zenray-meshes-v3-synthesis",
       "title": "ZenRay Meshes V3",
       "kind": "synthesis",
@@ -3278,6 +3535,49 @@
               "path": "index.html",
               "bytes": 786540,
               "sha256": "a411d8e447dadd8abaf93674f90ebf700b0289f9de5845c6fcf7d69ca3930c33"
+            }
+          ],
+          "thumb": "_thumb.webp"
+        }
+      ]
+    },
+    {
+      "id": "zenray-meshes-v6-synthesis",
+      "title": "ZenRay Meshes V6",
+      "kind": "synthesis",
+      "language": "fr",
+      "tags": [
+        "knight-elbow",
+        "v6"
+      ],
+      "projects": [
+        "zenray-meshes"
+      ],
+      "related": [],
+      "createdAt": "2026-11-14T22:17:20+01:00",
+      "updatedAt": "2026-11-14T22:17:20+01:00",
+      "latest": 1,
+      "status": "sealed",
+      "versions": [
+        {
+          "n": 1,
+          "dir": "zenray-meshes-v6-synthesis/V_001-14-November-2026-2217",
+          "main": "index.html",
+          "status": "sealed",
+          "storage": "local",
+          "createdAt": "2026-11-14T22:17:20+01:00",
+          "note": "Synthèse de la V6, Knight Elbow fini et validé le 14 November 2026 ; générée par Articles/build/BuildSynthesisV6.py",
+          "origin": null,
+          "files": [
+            {
+              "path": "_thumb.webp",
+              "bytes": 48642,
+              "sha256": "88b7bbafd6b0a6f26bf1a7405a7573b641331f959e1bb21071bca8bf58ce0ca8"
+            },
+            {
+              "path": "index.html",
+              "bytes": 981601,
+              "sha256": "72005fff97015862eb8c5cb15cde5bbc37a58b4c55878842944b7c6033afc0c4"
             }
           ],
           "thumb": "_thumb.webp"

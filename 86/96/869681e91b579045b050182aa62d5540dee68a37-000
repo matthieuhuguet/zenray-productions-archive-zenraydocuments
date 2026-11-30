@@ -1,9 +1,13 @@
 # ZenRay Documents
 
-85 documents. Generated 2026-11-14T12:04:23+01:00. The single source of truth is index.json.
+89 documents. Generated 2026-11-30T23:32:26+01:00. The single source of truth is index.json.
 
 | Document | Kind | Latest | Updated | Title | Projects |
 |---|---|---|---|---|---|
+| wheel-atoms-simple | design | V_001  | 2026-11-30 | Roue Tourbillon, progression simple (3 maquettes) | zenray-meshes |
+| muscle-car-claude1-20-november-2026 | synthesis | V_003  | 2026-11-20 | Muscle Car Claude 1 | zenray-meshes |
+| zenray-meshes-three-cars-19-november-2026 | synthesis | V_001  | 2026-11-19 | ZenRay Meshes, trois voitures | zenray-meshes |
+| zenray-meshes-v6-synthesis | synthesis | V_001  | 2026-11-14 | ZenRay Meshes V6 | zenray-meshes |
 | zenray-meshes-audit-report-a-to-z | design | V_002  | 2026-11-14 | Audit Visuel ZenRay Meshes 2.0 (A à Z) | zenray-meshes |
 | zenray-unified-gates-10s | design | V_001  | 2026-11-14 | ZenRay Meshes 2.0 : Matrice Unifiee des 14 Portes (10s) | zenray-meshes |
 | zenray-assembly-scale-contact-10s | design | V_001  | 2026-11-14 | ZenRay Meshes 2.0 : Assemblage Multi-Composants, Echelle Mannequin 1.76m et ContactGraph (10s) | zenray-meshes |
