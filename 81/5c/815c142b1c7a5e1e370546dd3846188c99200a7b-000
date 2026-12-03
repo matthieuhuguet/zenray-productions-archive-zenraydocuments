@@ -1,0 +1,64 @@
+{
+  "schema": "zenray-documents/document@1",
+  "id": "zenray-calendar-plan",
+  "title": "ZenRay Calendar Plan",
+  "kind": "article",
+  "language": "fr",
+  "tags": [
+    "zenray-edit",
+    "article"
+  ],
+  "projects": [
+    "zenray-calendar-plan-23-october-2026"
+  ],
+  "related": [],
+  "createdAt": "2026-12-03T14:40:17+01:00",
+  "updatedAt": "2026-12-03T14:40:17+01:00",
+  "latest": 1,
+  "status": "sealed",
+  "versions": [
+    {
+      "n": 1,
+      "dir": "zenray-calendar-plan/V_001-3-December-2026-1440",
+      "main": "index.html",
+      "status": "sealed",
+      "storage": "local",
+      "createdAt": "2026-12-03T14:40:17+01:00",
+      "note": "Project article 3 December 2026, SHA-256 959a62649598",
+      "origin": null,
+      "files": [
+        {
+          "path": "Article.json",
+          "bytes": 194260,
+          "sha256": "01c91a5ef17593d39a7570c16a0ec94adee9f33f07775741541253ec5e6b9a56"
+        },
+        {
+          "path": "ArticleCover.jpg",
+          "bytes": 144744,
+          "sha256": "5e4925cfde575a787dd47a5dcb4e4d97b1a0160508f4f36ee7a7c15a8fc8dd02"
+        },
+        {
+          "path": "Sources.json",
+          "bytes": 425,
+          "sha256": "1ee0773e0c2e52a09e823fa8098529a81d8fef0dd2fdc7656b7ef89b4f3bfca4"
+        },
+        {
+          "path": "_thumb.webp",
+          "bytes": 46474,
+          "sha256": "77ae78f9ff59b90c4eb4f0e863bea6bd7349867f0d947f500be3b3721e2477e2"
+        },
+        {
+          "path": "assets/journee-2026-10-24.png",
+          "bytes": 72488,
+          "sha256": "411f6cfa9641bfa02fd5bf5fd234a5ba3242e2e4a9c813974e9f4ef1abc9c0c8"
+        },
+        {
+          "path": "index.html",
+          "bytes": 681041,
+          "sha256": "959a62649598806c231e7352438590599e031e928bd8517ad26ca3a5340517e9"
+        }
+      ],
+      "thumb": "_thumb.webp"
+    }
+  ]
+}

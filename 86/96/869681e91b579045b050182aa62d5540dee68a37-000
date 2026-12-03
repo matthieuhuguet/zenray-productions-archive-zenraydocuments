@@ -1,9 +1,11 @@
 # ZenRay Documents
 
-89 documents. Generated 2026-11-30T23:32:26+01:00. The single source of truth is index.json.
+91 documents. Generated 2026-12-03T14:40:20+01:00. The single source of truth is index.json.
 
 | Document | Kind | Latest | Updated | Title | Projects |
 |---|---|---|---|---|---|
+| zenray-sales | article | V_001  | 2026-12-03 | ZenRay Sales | zenray-sales-23-october-2026 |
+| zenray-calendar-plan | article | V_001  | 2026-12-03 | ZenRay Calendar Plan | zenray-calendar-plan-23-october-2026 |
 | wheel-atoms-simple | design | V_001  | 2026-11-30 | Roue Tourbillon, progression simple (3 maquettes) | zenray-meshes |
 | muscle-car-claude1-20-november-2026 | synthesis | V_003  | 2026-11-20 | Muscle Car Claude 1 | zenray-meshes |
 | zenray-meshes-three-cars-19-november-2026 | synthesis | V_001  | 2026-11-19 | ZenRay Meshes, trois voitures | zenray-meshes |
